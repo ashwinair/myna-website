@@ -338,9 +338,9 @@
       <div class="privacy-badge">🔒 Privacy Policy</div>
       <h1>Your data stays<br />on your Mac.</h1>
       <p class="lead">
-        Myna is built on a simple principle: your conversations are yours. We don't collect, store, or transmit any of your data to external servers — ever.
+        Myna is built on a simple principle: your conversations are yours. We don't collect your data, and Myna never sends it to our servers or to any cloud service.
       </p>
-      <p class="meta">Last updated: March 21, 2026 · Effective: March 21, 2026</p>
+      <p class="meta">Last updated: December 6, 2026 · Effective: December 6, 2026</p>
     </div>
 
     <!-- TL;DR -->
@@ -348,8 +348,8 @@
       <h2>The short version</h2>
       <ul>
         <li><span class="check">✓</span> Myna does not collect, sell, or share your personal data.</li>
-        <li><span class="check">✓</span> All transcription and AI summarization happens entirely on your device.</li>
-        <li><span class="check">✓</span> We have no servers. Your audio and transcripts never leave your Mac.</li>
+        <li><span class="check">✓</span> Transcription happens on your Mac. Summaries are written on your Mac by Apple Intelligence, or by a model you run yourself if you choose one.</li>
+        <li><span class="check">✓</span> We have no servers. Your audio never leaves your Mac, and a transcript only leaves it if you send it to a model server of your own.</li>
         <li><span class="check">✓</span> Myna does not use analytics, advertising, or tracking SDKs.</li>
         <li><span class="check">✓</span> You can delete all app data at any time by deleting the app.</li>
       </ul>
@@ -362,7 +362,7 @@
         Myna ("we", "our", "the app") is a macOS application developed by Ashwin Nair. This Privacy Policy explains how Myna handles information when you use the application. We are committed to protecting your privacy. This policy applies to all versions of Myna distributed through the Mac App Store.
       </p>
       <p>
-        Myna is designed to function entirely on-device. We do not operate servers that receive, process, or store your data. The app has no user accounts and requires no sign-in.
+        Myna is designed to work on your own devices. We do not operate servers that receive, process, or store your data. The app has no user accounts and requires no sign-in.
       </p>
     </div>
 
@@ -372,7 +372,7 @@
     <div class="policy-section">
       <h2>2. Information Myna accesses</h2>
       <p>
-        Myna requests access to the following system resources. All data accessed remains on your device at all times.
+        Myna requests access to the following system resources. All data accessed remains on your device, except a transcript you choose to summarize with your own model (see section 5).
       </p>
 
       <table class="permission-table">
@@ -448,12 +448,15 @@
 
     <!-- 5 -->
     <div class="policy-section">
-      <h2>5. Apple Intelligence &amp; on-device AI</h2>
+      <h2>5. AI summaries</h2>
       <p>
-        Myna uses Apple's <strong>FoundationModels</strong> framework to generate meeting summaries. This framework is part of Apple Intelligence and runs entirely on your device using Apple Silicon. No data is sent to Apple's servers or any third-party AI service for summarization.
+        By default, Myna writes meeting summaries with Apple's <strong>FoundationModels</strong> framework, part of Apple Intelligence, which runs on your Mac. Apple's own privacy practices for Apple Intelligence apply. You can learn more at <a href="https://www.apple.com/privacy/" target="_blank" rel="noopener">apple.com/privacy</a>.
       </p>
       <p>
-        Apple's own privacy practices for Apple Intelligence apply. You can learn more at <a href="https://www.apple.com/privacy/" target="_blank" rel="noopener">apple.com/privacy</a>.
+        <strong>Your own model (optional).</strong> In Settings › Summaries you can choose Ollama or LM Studio instead. Myna then sends the meeting's transcript, your notes and its summary instructions to the model server at the address you enter, and gets the summary back. It also asks that server which models it has. Myna only connects to addresses on your Mac or your local network, such as localhost, private network addresses, .local names and Tailscale addresses. It refuses public internet addresses, and macOS may ask you to allow local network access.
+      </p>
+      <p>
+        That server is software you install and run, not a service we operate, and we never see what is sent to it. What happens to the data on that machine depends on that software and on whoever runs the machine. The server address and model name you choose are stored only on your Mac.
       </p>
     </div>
 
@@ -473,7 +476,7 @@
     <div class="policy-section">
       <h2>7. Third-party services</h2>
       <p>
-        Myna does not integrate with or transmit data to any third-party services, APIs, or platforms. The only external framework used for intelligence features is Apple's own on-device FoundationModels (Apple Intelligence), which operates locally.
+        Myna does not send your data to us or to any cloud service, and it contains no third-party SDKs. Apart from Apple's own frameworks, the only software Myna talks to is a model server you choose to run yourself for summaries (see section 5), which is not a service we operate.
       </p>
       <p>
         Distribution of Myna through the Mac App Store is subject to Apple's Privacy Policy, which you can read at <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a>.

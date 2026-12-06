@@ -7,7 +7,7 @@
 - Platform: macOS 26 or later, Apple Silicon only. Mac App Store: https://apps.apple.com/app/id6761560187?mt=12
 - What it captures: the microphone and the Mac's system audio at the same time, so it works with Zoom, Google Meet, Microsoft Teams, FaceTime, Slack huddles, browser calls and in-person conversations.
 - Transcription: Apple's on-device speech recognition. Works offline once the language's speech model has downloaded.
-- Summaries: Apple Intelligence, on-device. Needs Apple Intelligence turned on in System Settings. Templates for general meetings, 1:1s, standups, interviews, sales calls, customer discovery and project syncs.
+- Summaries: Apple Intelligence, on-device. Needs Apple Intelligence turned on in System Settings. Since version 1.8, Macs without Apple Intelligence can use a model the user runs themselves with Ollama or LM Studio, on the same Mac or the local network. Templates for general meetings, 1:1s, standups, interviews, sales calls, customer discovery and project syncs.
 - Privacy: no servers, no account, no analytics or tracking SDKs. Transcripts and summaries are stored on the Mac.
 - Other features: calendar-aware (shows upcoming meetings and detects calls starting), autosaves a draft every 15 seconds and recovers it after a crash or shutdown, export and share notes as text.
 - Interface languages: English, Simplified Chinese, Japanese, German, French, Spanish, Brazilian Portuguese.
