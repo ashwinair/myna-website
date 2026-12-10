@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私政策 — Myna</title>
+  <meta name="description" content="Myna 隐私政策：我们不收集你的数据，会议内容保存在你的 Mac 上。" />
+  <link rel="icon" href="./assets/logo.png" type="image/png" />
+  <link rel="canonical" href="https://myna.ashwinair.app/privacy-zh" />
+  <link rel="alternate" hreflang="en" href="https://myna.ashwinair.app/privacy" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://myna.ashwinair.app/privacy-zh" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+
+    :root {
+      --accent:        #DE7171;
+      --accent-soft:   rgba(222, 113, 113, 0.10);
+      --accent-mid:    rgba(222, 113, 113, 0.22);
+      --black:         #0a0a0a;
+      --bg:            #ffffff;
+      --surface:       #fafafa;
+      --border:        #e8e8e8;
+      --text-primary:  #0a0a0a;
+      --text-secondary:#525252;
+      --text-tertiary: #909090;
+      --font:          'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    }
+
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text-primary);
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Nav ── */
+    nav {
+      position: sticky;
+      top: 0;
+      background: rgba(255,255,255,0.90);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+      z-index: 100;
+    }
+    .nav-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 32px;
+      height: 58px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .nav-logo img { width: 28px; height: 28px; border-radius: 7px; }
+    .nav-logo span { font-size: 16px; font-weight: 600; color: var(--text-primary); }
+    .nav-back {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+    .nav-back:hover { color: var(--text-primary); text-decoration: none; }
+
+    /* ── Layout ── */
+    .page {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 72px 32px 100px;
+    }
+
+    /* ── Hero block ── */
+    .page-header {
+      margin-bottom: 56px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .privacy-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-mid);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+      letter-spacing: 0.02em;
+    }
+
+    .page-header h1 {
+      font-size: 40px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+
+    .page-header .lead {
+      font-size: 17px;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      max-width: 560px;
+    }
+
+    .meta {
+      margin-top: 20px;
+      font-size: 13px;
+      color: var(--text-tertiary);
+    }
+
+    /* ── TL;DR card ── */
+    .tldr {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 12px;
+      padding: 28px 28px;
+      margin-bottom: 56px;
+    }
+    .tldr h2 {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    .tldr ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .tldr li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+    .tldr li .check {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* ── Sections ── */
+    .policy-section {
+      margin-bottom: 48px;
+    }
+
+    .policy-section h2 {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+      margin-bottom: 16px;
+    }
+
+    .policy-section p {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+      margin-bottom: 14px;
+    }
+    .policy-section p:last-child { margin-bottom: 0; }
+
+    .policy-section ul {
+      margin: 12px 0 14px 0;
+      padding-left: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .policy-section li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+    .policy-section li::before {
+      content: '–';
+      color: var(--text-tertiary);
+      flex-shrink: 0;
+      font-weight: 400;
+    }
+
+    .permission-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    .permission-table th {
+      text-align: left;
+      font-weight: 600;
+      color: var(--text-primary);
+      padding: 10px 16px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      border-top: 1px solid var(--border);
+    }
+    .permission-table th:first-child { border-radius: 8px 0 0 0; border-left: 1px solid var(--border); }
+    .permission-table th:last-child  { border-radius: 0 8px 0 0;  border-right: 1px solid var(--border); }
+    .permission-table td {
+      padding: 11px 16px;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    .permission-table td:first-child { border-left: 1px solid var(--border); font-weight: 500; color: var(--text-primary); }
+    .permission-table td:last-child  { border-right: 1px solid var(--border); }
+    .permission-table tr:last-child td:first-child { border-radius: 0 0 0 8px; }
+    .permission-table tr:last-child td:last-child  { border-radius: 0 0 8px 0; }
+
+    /* ── Divider ── */
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 48px 0;
+    }
+
+    /* ── Contact card ── */
+    .contact-card {
+      background: var(--black);
+      color: white;
+      border-radius: 16px;
+      padding: 36px 36px;
+      margin-top: 56px;
+    }
+    .contact-card h2 {
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      letter-spacing: -0.025em;
+    }
+    .contact-card p {
+      font-size: 14.5px;
+      color: rgba(255,255,255,0.55);
+      margin-bottom: 22px;
+      line-height: 1.65;
+    }
+    .contact-card a {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: white;
+      color: var(--black);
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.15s;
+    }
+    .contact-card a:hover { background: #f0f0f0; }
+
+    /* ── Footer ── */
+    footer {
+      border-top: 1px solid var(--border);
+      margin-top: 80px;
+      padding: 32px 0;
+    }
+    .footer-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      text-decoration: none;
+    }
+    .footer-logo img { width: 24px; height: 24px; border-radius: 6px; }
+    .footer-logo span { font-size: 14px; font-weight: 600; color: var(--text-primary); }
+    .footer-links { display: flex; gap: 24px; list-style: none; }
+    .footer-links a { font-size: 13px; color: var(--text-tertiary); text-decoration: none; }
+    .footer-links a:hover { color: var(--text-primary); }
+    .footer-copy { font-size: 13px; color: var(--text-tertiary); }
+
+    @media (max-width: 768px) {
+      .nav-inner { padding: 0 20px; }
+      .page { padding: 40px 20px 60px; }
+      .page-header h1 { font-size: 30px; }
+      .permission-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+      .contact-card { padding: 28px 20px; }
+      .footer-inner { flex-direction: column; gap: 16px; text-align: center; }
+      .footer-links { gap: 16px; }
+    }
+      /* Chinese: keep permission names on one line instead of one character per line. */
+    .permission-table th:first-child,
+    .permission-table td:first-child { white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+  <!-- Nav -->
+  <nav>
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">
+        <img src="./assets/logo.png" alt="Myna" />
+        <span>Myna</span>
+      </a>
+      <a href="/" class="nav-back">← 返回首页</a>
+    </div>
+  </nav>
+
+  <div class="page">
+
+    <!-- Header -->
+    <div class="page-header">
+      <div class="privacy-badge">🔒 隐私政策</div>
+      <h1>你的数据<br />留在你的 Mac 上。</h1>
+      <p class="lead">
+        Myna 遵循一个简单的原则：你的对话属于你自己。我们不收集你的数据，Myna 也从不把数据发送到我们的服务器或任何云服务。
+      </p>
+      <p class="meta">更新日期：2026 年 12 月 11 日 · 生效日期：2026 年 12 月 11 日 · <a href="/privacy">English</a></p>
+    </div>
+
+    <!-- TL;DR -->
+    <div class="tldr">
+      <h2>简要说明</h2>
+      <ul>
+        <li><span class="check">✓</span> Myna 不收集、出售或共享你的个人信息。</li>
+        <li><span class="check">✓</span> 语音转写在你的 Mac 上完成。摘要由 Apple 智能在你的 Mac 上生成；如果你自行选择，也可以由你自己运行的模型生成（中国大陆不提供此选项）。</li>
+        <li><span class="check">✓</span> 我们没有服务器。你的音频从不离开你的 Mac；只有当你把转写内容发送到你自己的模型服务器时，转写内容才会离开这台 Mac。</li>
+        <li><span class="check">✓</span> Myna 不使用任何统计分析、广告或追踪 SDK。</li>
+        <li><span class="check">✓</span> 你可以随时删除本应用，以删除其全部数据。</li>
+      </ul>
+    </div>
+
+    <!-- 1 -->
+    <div class="policy-section">
+      <h2>1. 概述</h2>
+      <p>
+        Myna（以下简称“我们”或“本应用”）是由 Ashwin Nair 开发的 macOS 应用。本隐私政策说明你使用本应用时 Myna 如何处理信息。我们致力于保护你的隐私。本政策适用于通过 Mac App Store 发布的所有 Myna 版本。
+      </p>
+      <p>
+        Myna 的设计是在你自己的设备上运行。我们不运营任何接收、处理或存储你数据的服务器。本应用没有用户账户，也无需登录。
+      </p>
+    </div>
+
+    <hr class="divider" />
+
+    <!-- 2 -->
+    <div class="policy-section">
+      <h2>2. Myna 访问的信息</h2>
+      <p>
+        Myna 会请求访问以下系统资源。所访问的全部数据都保留在你的设备上，唯一的例外是你选择交给自己的模型生成摘要的转写内容（见第 5 节）。
+      </p>
+
+      <table class="permission-table">
+        <thead>
+          <tr>
+            <th>权限</th>
+            <th>用途</th>
+            <th>是否存储</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>麦克风</td>
+            <td>在会议中采集你的声音，用于实时转写。</td>
+            <td>音频仅在内存中处理，随后即被丢弃。只有转写得到的文字保存在本机。</td>
+          </tr>
+          <tr>
+            <td>屏幕录制</td>
+            <td>通过 ScreenCaptureKit 采集 Mac 的系统音频（例如腾讯会议、Zoom、Teams 中远程参会者的声音）。</td>
+            <td>不采集也不存储任何画面。音频仅在内存中处理，转写后即被丢弃。</td>
+          </tr>
+          <tr>
+            <td>语音识别</td>
+            <td>使用 Apple 的设备端语音框架把语音转换为文字。</td>
+            <td>完全由 Apple 的框架在设备端处理。得到的文字保存在本应用位于本机的 SwiftData 数据库中。</td>
+          </tr>
+          <tr>
+            <td>日历</td>
+            <td>读取你的日历事件，在应用中显示即将开始的会议。</td>
+            <td>日历数据仅在运行时读取并在应用内显示，Myna 从不把它写入磁盘，也不会发送到任何地方。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        你可以随时在<strong>“系统设置 → 隐私与安全性”</strong>中撤回上述任何权限。撤回某项权限会停用相应功能，但不影响应用的其他部分。
+      </p>
+    </div>
+
+    <hr class="divider" />
+
+    <!-- 3 -->
+    <div class="policy-section">
+      <h2>3. 我们不收集的数据</h2>
+      <p>Myna 不收集、传输或处理以下信息：</p>
+      <ul>
+        <li>你的姓名、电子邮件地址或任何账户信息</li>
+        <li>设备标识符、IP 地址或位置信息</li>
+        <li>录音（原始音频从不写入磁盘）</li>
+        <li>使用情况统计、发送给我们的崩溃报告或遥测数据</li>
+        <li>广告标识符（Myna 不含任何广告）</li>
+        <li>任何来自第三方 SDK 的数据：Myna 不使用任何第三方统计或追踪库</li>
+      </ul>
+    </div>
+
+    <hr class="divider" />
+
+    <!-- 4 -->
+    <div class="policy-section">
+      <h2>4. 数据如何保存在本机</h2>
+      <p>
+        会议转写内容和 AI 生成的摘要使用 Apple 的 SwiftData 框架保存在设备上的数据库中。这些数据存放在你 Mac 上本应用的沙盒容器内，受 macOS 标准文件系统安全机制保护。
+      </p>
+      <p>
+        如果你在系统设置中为 Myna 开启了 iCloud 云盘，macOS 可能会按系统的标准行为把这些数据同步到 iCloud。该同步完全由 Apple 的 iCloud 服务和你的 macOS 设置控制，Myna 不会发起或管理同步。
+      </p>
+      <p>
+        如需永久删除 Myna 保存的全部数据，只需从你的 Mac 上删除本应用。你也可以随时在应用内删除单条会议记录。
+      </p>
+    </div>
+
+    <hr class="divider" />
+
+    <!-- 5 -->
+    <div class="policy-section">
+      <h2>5. AI 摘要</h2>
+      <p>
+        默认情况下，Myna 使用 Apple 的 <strong>FoundationModels</strong> 框架生成会议摘要。该框架是 Apple 智能的一部分，在你的 Mac 上运行，并适用 Apple 关于 Apple 智能的隐私做法。详情请见 <a href="https://www.apple.com/privacy/" target="_blank" rel="noopener">apple.com/privacy</a>。
+      </p>
+      <p>
+        <strong>自行运行的模型（可选）。</strong>在中国大陆以外，你可以在“设置 › 摘要”中改用 Ollama 或 LM Studio。此时 Myna 会把会议的转写内容、你的笔记和摘要指令发送到你填写的地址上的模型服务器，并取回摘要；它还会向该服务器查询可用的模型。Myna 只连接你的 Mac 或你本地网络上的地址，例如 localhost、私有网络地址、.local 名称和 Tailscale 地址，并拒绝公共互联网地址；macOS 可能会请你允许本地网络访问。<strong>中国大陆不提供此选项，摘要只由 Apple 智能生成。</strong>
+      </p>
+      <p>
+        该服务器是你自行安装和运行的软件，不是我们运营的服务，我们也无法看到发送给它的任何内容。数据在那台机器上如何处理，取决于该软件以及运行那台机器的人。你选择的服务器地址和模型名称只保存在你的 Mac 上。
+      </p>
+    </div>
+
+    <hr class="divider" />
+
+    <!-- 6 -->
+    <div class="policy-section">
+      <h2>6. 儿童隐私</h2>
+      <p>
+        Myna 并非面向 14 周岁以下的儿童。我们不会在知情的情况下收集任何儿童的信息。由于 Myna 完全不收集用户数据，因此不会收集任何年龄段用户的数据。
+      </p>
+    </div>
+
+    <hr class="divider" />
+
+    <!-- 7 -->
+    <div class="policy-section">
+      <h2>7. 第三方服务</h2>
+      <p>
+        Myna 不会把你的数据发送给我们或任何云服务，也不包含任何第三方 SDK。除 Apple 自身的框架外，Myna 唯一会通信的软件，是你为生成摘要而自行运行的模型服务器（见第 5 节，中国大陆不提供），它不是我们运营的服务。
+      </p>
+      <p>
+        通过 Mac App Store 发布 Myna 须遵守 Apple 的隐私政策，详情请见 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a>。
+      </p>
+    </div>
+
+    <hr class="divider" />
+
+    <!-- 8 -->
+    <div class="policy-section">
+      <h2>8. 本政策的变更</h2>
+      <p>
+        我们可能会不时更新本隐私政策。更新时，我们会修改本页顶部的“更新日期”；如有重大变更，我们会通过应用内通知或 App Store 更新说明告知用户。
+      </p>
+      <p>
+        变更后继续使用 Myna，即表示你接受更新后的政策。建议你定期查看本页面。
+      </p>
+    </div>
+
+    <hr class="divider" />
+
+    <!-- 9 -->
+    <div class="policy-section">
+      <h2>9. 你的权利</h2>
+      <p>
+        由于 Myna 不在外部服务器上收集或存储任何个人信息，我们手中没有可以为你提供、更正或删除的数据。Myna 产生的全部数据都保存在你的设备上，完全由你掌控：你可以在应用内查看、修改、导出或删除会议记录，也可以通过删除本应用删除全部数据。
+      </p>
+      <p>
+        我们的做法是不收集任何数据、全部内容保存在本机，这一做法同样适用于你所在地区的个人信息保护法规，包括《中华人民共和国个人信息保护法》、欧盟《通用数据保护条例》（GDPR）和美国加州《消费者隐私法》（CCPA）。
+      </p>
+    </div>
+
+    <hr class="divider" />
+
+    <!-- 10 -->
+    <div class="policy-section">
+      <h2>10. 中国大陆用户须知</h2>
+      <p>
+        个人信息处理者：Ashwin Nair（Myna 开发者）。联系方式：<a href="mailto:support@ashwinair.app">support@ashwinair.app</a>。
+      </p>
+      <p>
+        Myna 不收集你的个人信息，也不向我们或任何第三方提供你的个人信息，因此不存在由我们进行的个人信息出境。会议录音在你的 Mac 上实时转写后即被丢弃；会议内容、转写文字和摘要只保存在你的 Mac 上，由你自行决定保留、导出或删除。在中国大陆，摘要只由设备端的 Apple 智能生成。
+      </p>
+      <p>
+        本政策提供中文和英文版本。两个版本如有不一致，以中文版本为准。
+      </p>
+    </div>
+
+    <!-- Contact -->
+    <div class="contact-card">
+      <h2>对隐私有疑问？</h2>
+      <p>
+        如果你对 Myna 如何处理数据有任何疑问，欢迎联系我们，我们会尽快回复。邮箱：<a href="mailto:support@ashwinair.app">support@ashwinair.app</a>
+      </p>
+      <a href="/support">联系支持 →</a>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <a href="/" class="footer-logo">
+        <img src="./assets/logo.png" alt="Myna" />
+        <span>Myna</span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="/privacy-zh">隐私政策</a></li>
+        <li><a href="/privacy">Privacy Policy (English)</a></li>
+        <li><a href="/support">支持</a></li>
+        <li><a href="/">首页</a></li>
+      </ul>
+      <p class="footer-copy">© 2026 Myna. 保留所有权利。</p>
+    </div>
+  </footer>
+
+</body>
+</html>
