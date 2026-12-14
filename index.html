@@ -829,12 +829,24 @@
 
     .steps-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 40px;
+      gap: 88px;
     }
 
     .step {
-      text-align: center;
+      display: grid;
+      grid-template-columns: 2fr 3fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .step:nth-child(even) { grid-template-columns: 3fr 2fr; }
+    .step:nth-child(even) .step-shot { order: -1; }
+
+    .step-shot {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      box-shadow: 0 0 0 1px rgba(0,0,0,0.08), 0 20px 50px rgba(0,0,0,0.12);
     }
 
     .step-num {
@@ -847,19 +859,19 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      margin: 0 auto 20px;
+      margin: 0 0 20px;
       letter-spacing: -0.2px;
     }
 
     .step-title {
-      font-size: 16px;
+      font-size: 22px;
       font-weight: 700;
       margin-bottom: 10px;
       letter-spacing: -0.2px;
     }
 
     .step-desc {
-      font-size: 14px;
+      font-size: 16px;
       color: var(--text-secondary);
       line-height: 1.65;
     }
@@ -1233,7 +1245,9 @@
       .final-cta  { padding: 60px 0; }
 
       .features-grid { grid-template-columns: 1fr; }
-      .steps-grid    { grid-template-columns: 1fr; gap: 48px; }
+      .steps-grid    { gap: 56px; }
+      .step, .step:nth-child(even) { grid-template-columns: 1fr; gap: 24px; }
+      .step:nth-child(even) .step-shot { order: 0; }
       .privacy-grid  { grid-template-columns: 1fr; }
       .pricing-grid  { grid-template-columns: 1fr; }
 
@@ -1637,21 +1651,30 @@
         <h2 class="section-title">From calendar to notes<br />in three steps.</h2>
       </div>
 
-      <div class="steps-grid fade-up">
-        <div class="step">
-          <div class="step-num">1</div>
-          <div class="step-title">Connect your calendar</div>
-          <p class="step-desc">Myna reads your macOS Calendar to detect upcoming meetings automatically. No setup needed — just grant access once.</p>
+      <div class="steps-grid">
+        <div class="step fade-up">
+          <div>
+            <div class="step-num">1</div>
+            <div class="step-title">Connect your calendar</div>
+            <p class="step-desc">Myna reads your macOS Calendar to detect upcoming meetings automatically. No setup needed — just grant access once.</p>
+          </div>
+          <img class="step-shot" src="./assets/myna-upcoming-meetings.png" alt="Myna's Today screen on a Mac, listing upcoming calendar meetings with Record and Join buttons above recent notes" width="1146" height="886" loading="lazy" />
         </div>
-        <div class="step">
-          <div class="step-num">2</div>
-          <div class="step-title">Record &amp; transcribe</div>
-          <p class="step-desc">Hit record when your meeting starts. Myna captures mic and system audio in real-time and transcribes every word live.</p>
+        <div class="step fade-up">
+          <div>
+            <div class="step-num">2</div>
+            <div class="step-title">Record &amp; transcribe</div>
+            <p class="step-desc">Hit record when your meeting starts. Myna captures mic and system audio in real-time and transcribes every word live.</p>
+          </div>
+          <img class="step-shot" src="./assets/myna-live-transcript.png" alt="Myna recording a team standup, with a live transcript that labels each line You or Speaker" width="1146" height="886" loading="lazy" />
         </div>
-        <div class="step">
-          <div class="step-num">3</div>
-          <div class="step-title">Get your summary</div>
-          <p class="step-desc">When the meeting ends, Myna generates a clean AI summary using Apple Intelligence. Your notes are ready in seconds.</p>
+        <div class="step fade-up">
+          <div>
+            <div class="step-num">3</div>
+            <div class="step-title">Get your summary</div>
+            <p class="step-desc">When the meeting ends, Myna generates a clean AI summary using Apple Intelligence. Your notes are ready in seconds.</p>
+          </div>
+          <img class="step-shot" src="./assets/myna-meeting-summary.png" alt="A meeting summary in Myna with an overview, a list of decisions and action items" width="1146" height="886" loading="lazy" />
         </div>
       </div>
     </div>
